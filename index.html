@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Voyager - Master DevOps Technologies</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- навигация -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">DevOps Voyager</div>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link active">Главная</a>
+                <a href="#what-is-devops" class="nav-link">Что такое DevOps?</a>
+                <a href="#technologies" class="nav-link">Технологии</a>
+                <a href="#roadmap" class="nav-link">План</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" id="closeMenu">
+            <i data-feather="x"></i>
+        </button>
+        <a href="#hero" class="mobile-nav-link active">Главная</a>
+        <a href="#what-is-devops" class="mobile-nav-link">Что такое DevOps?</a>
+        <a href="#technologies" class="mobile-nav-link">Технологии</a>
+        <a href="#roadmap" class="mobile-nav-link">План</a>
+    </div>
+
+    <!-- главная секция -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Освойте DevOps:<br>С Нуля до Профи</h1>
+                <p>Полное руководство по инструментам и практикам для становления DevOps-инженером.</p>
+                <a href="#roadmap" class="cta-button">
+                    Изучить план
+                    <i data-feather="arrow-down" style="margin-left: 8px;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- секция девопс -->
+    <section id="what-is-devops" class="what-is-devops">
+        <div class="container">
+            <div class="section-header">
+                <h2>Что такое DevOps?</h2>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="devops-content">
+                <div class="devops-visual">
+                    <div class="devops-loop">
+                        <div class="loop-point" style="--i:0">Plan</div>
+                        <div class="loop-point" style="--i:1">Code</div>
+                        <div class="loop-point" style="--i:2">Build</div>
+                        <div class="loop-point" style="--i:3">Test</div>
+                        <div class="loop-point" style="--i:4">Release</div>
+                        <div class="loop-point" style="--i:5">Deploy</div>
+                        <div class="loop-point" style="--i:6">Operate</div>
+                        <div class="loop-point" style="--i:7">Monitor</div>
+                        <div class="loop-arrow">
+                            <i data-feather="refresh-cw"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="devops-text">
+                    <h3>Культура Сотрудничества</h3>
+                    <p>DevOps — это набор практик, объединяющих разработку программного обеспечения (Dev) и IT-операции (Ops). Он направлен на оптимизацию жизненного цикла разработки систем и обеспечение непрерывной поставки с высоким качеством программного обеспечения.</p>
+                    <p>DevOps дополняет гибкую разработку программного обеспечения; многие аспекты DevOps пришли из методологии Agile. Ключевые принципы включают автоматизацию, непрерывную поставку и культуру сотрудничества между командами разработки и эксплуатации.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- секция технологии -->
+    <section id="technologies">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ключевые технологии DevOps</h2>
+                <p class="section-subtitle">Изучите основные инструменты и платформы, которые питают современные практики DevOps</p>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="technologies-grid">
+                <!-- гит -->
+                <div class="tech-card">
+                    <div class="tech-icon version-control">
+                        <i data-feather="git-branch"></i>
+                    </div>
+                    <h3>Системы контроля версий</h3>
+                    <p>Эффективное управление и отслеживание изменений в вашей кодовой базе</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Git</span>
+                        <span class="tool-item">GitHub</span>
+                        <span class="tool-item">GitLab</span>
+                        <span class="tool-item">Bitbucket</span>
+                    </div>
+                </div>
+                
+                <!-- CI/CD -->
+                <div class="tech-card">
+                    <div class="tech-icon cicd">
+                        <i data-feather="repeat"></i>
+                    </div>
+                    <h3>CI/CD и автоматизация</h3>
+                    <p>Автоматизация процессов сборки, тестирования и развертывания</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Jenkins</span>
+                        <span class="tool-item">GitLab CI</span>
+                        <span class="tool-item">GitHub Actions</span>
+                        <span class="tool-item">CircleCI</span>
+                    </div>
+                </div>
+                
+                <!-- инфраструктура -->
+                <div class="tech-card">
+                    <div class="tech-icon iac">
+                        <i data-feather="code"></i>
+                    </div>
+                    <h3>Инфраструктура как код</h3>
+                    <p>Управление и предоставление инфраструктуры через код</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Terraform</span>
+                        <span class="tool-item">Ansible</span>
+                        <span class="tool-item">CloudFormation</span>
+                        <span class="tool-item">Pulumi</span>
+                    </div>
+                </div>
+                
+                <!-- контейнеризация -->
+                <div class="tech-card">
+                    <div class="tech-icon containerization">
+                        <i data-feather="box"></i>
+                    </div>
+                    <h3>Контейнеризация</h3>
+                    <p>Упаковка приложений с зависимостями для согласованности</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Docker</span>
+                        <span class="tool-item">Podman</span>
+                        <span class="tool-item">Containerd</span>
+                    </div>
+                </div>
+                
+                <!-- оркестрация -->
+                <div class="tech-card">
+                    <div class="tech-icon orchestration">
+                        <i data-feather="layers"></i>
+                    </div>
+                    <h3>Оркестрация контейнеров</h3>
+                    <p>Автоматизация развертывания, масштабирования и управления контейнерами</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Kubernetes</span>
+                        <span class="tool-item">Docker Swarm</span>
+                        <span class="tool-item">Nomad</span>
+                    </div>
+                </div>
+                
+                <!-- облачные платформы -->
+                <div class="tech-card">
+                    <div class="tech-icon cloud">
+                        <i data-feather="cloud"></i>
+                    </div>
+                    <h3>Облачные платформы</h3>
+                    <p>Масштабируемая инфраструктура и услуги по требованию</p>
+                    <div class="tool-list">
+                        <span class="tool-item">AWS</span>
+                        <span class="tool-item">Azure</span>
+                        <span class="tool-item">GCP</span>
+                        <span class="tool-item">DigitalOcean</span>
+                    </div>
+                </div>
+                
+                <!-- мониторинг -->
+                <div class="tech-card">
+                    <div class="tech-icon monitoring">
+                        <i data-feather="activity"></i>
+                    </div>
+                    <h3>Мониторинг и логирование</h3>
+                    <p>Получение видимости производительности системы и проблем</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Prometheus</span>
+                        <span class="tool-item">Grafana</span>
+                        <span class="tool-item">ELK Stack</span>
+                        <span class="tool-item">Datadog</span>
+                    </div>
+                </div>
+                
+                <!-- инфобез -->
+                <div class="tech-card">
+                    <div class="tech-icon security">
+                        <i data-feather="shield"></i>
+                    </div>
+                    <h3>Безопасность</h3>
+                    <p>Интеграция безопасности на протяжении всего жизненного цикла разработки</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Vault</span>
+                        <span class="tool-item">Trivy</span>
+                        <span class="tool-item">SonarQube</span>
+                        <span class="tool-item">Snyk</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- родмап -->
+    <section id="roadmap" class="roadmap">
+        <div class="container">
+            <div class="section-header">
+                <h2>DevOps Learning Roadmap</h2>
+                <p class="section-subtitle">Пошаговое руководство по освоению DevOps от основ до продвинутых концепций</p>
+                <div class="section-divider"></div>
+            </div>
+            
+            <div class="roadmap-steps">
+                <!-- 1 -->
+                <div class="roadmap-step">
+                    <div class="step-number">1</div>
+                    <h3>Основы: Linux и скрипты</h3>
+                    <p>Начните с основ операционной системы Linux и командной строки. Изучите основные скрипты на Bash и Python для автоматизации.</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Linux Fundamentals</span>
+                        <span class="tool-item">Bash Scripting</span>
+                        <span class="tool-item">Python Basics</span>
+                        <span class="tool-item">CLI Proficiency</span>
+                    </div>
+                </div>
+                
+                <!-- 2 -->
+                <div class="roadmap-step">
+                    <div class="step-number">2</div>
+                    <h3>Контроль версий: Освойте Git</h3>
+                    <p>Изучите основы Git и рабочие процессы совместной работы. Поймите стратегии ветвления и процессы код-ревью.</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Git Fundamentals</span>
+                        <span class="tool-item">Branching Strategies</span>
+                        <span class="tool-item">GitHub/GitLab</span>
+                        <span class="tool-item">Pull Requests</span>
+                    </div>
+                </div>
+                
+                <!-- 3 -->
+                <div class="roadmap-step">
+                    <div class="step-number">3</div>
+                    <h3>CI/CD: Создание автоматизированных пайплайнов</h3>
+                    <p>Реализуйте непрерывную интеграцию и развертывание. Автоматизируйте процессы тестирования, сборки и развертывания.</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Jenkins</span>
+                        <span class="tool-item">GitLab CI</span>
+                        <span class="tool-item">GitHub Actions</span>
+                        <span class="tool-item">Pipeline as Code</span>
+                    </div>
+                </div>
+                
+                <!-- 4 -->
+                <div class="roadmap-step">
+                    <div class="step-number">4</div>
+                    <h3>Инфраструктура как код (IaC)</h3>
+                    <p>Управляйте инфраструктурой через код для согласованности и повторяемости. Изучите инструменты управления конфигурацией и предоставления.</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Terraform</span>
+                        <span class="tool-item">Ansible</span>
+                        <span class="tool-item">CloudFormation</span>
+                        <span class="tool-item">Packer</span>
+                    </div>
+                </div>
+                
+                <!-- 5 -->
+                <div class="roadmap-step">
+                    <div class="step-number">5</div>
+                    <h3>Контейнеры: Изучите Docker</h3>
+                    <p>Упаковывайте приложения с зависимостями используя контейнеры. Поймите образы контейнеров, Dockerfiles и реестры контейнеров.</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Docker Fundamentals</span>
+                        <span class="tool-item">Docker Compose</span>
+                        <span class="tool-item">Image Optimization</span>
+                        <span class="tool-item">Container Security</span>
+                    </div>
+                </div>
+                
+                <!-- 6 -->
+                <div class="roadmap-step">
+                    <div class="step-number">6</div>
+                    <h3>Оркестрация: Освойте Kubernetes</h3>
+                    <p>Развертывайте и управляйте контейнеризированными приложениями в масштабе. Изучите архитектуру Kubernetes, поды, сервисы и развертывания.</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Kubernetes Basics</span>
+                        <span class="tool-item">Helm Charts</span>
+                        <span class="tool-item">Service Mesh</span>
+                        <span class="tool-item">Cluster Management</span>
+                    </div>
+                </div>
+                
+                <!-- 7 -->
+                <div class="roadmap-step">
+                    <div class="step-number">7</div>
+                    <h3>Облачные платформы</h3>
+                    <p>Развертывайте и управляйте сервисами на основных облачных провайдерах. Освойте облачно-нативные сервисы и архитектуры.</p>
+                    <div class="tool-list">
+                        <span class="tool-item">AWS/Azure/GCP</span>
+                        <span class="tool-item">Serverless</span>
+                        <span class="tool-item">Cloud Networking</span>
+                        <span class="tool-item">Cost Optimization</span>
+                    </div>
+                </div>
+                
+                <!-- 8 -->
+                <div class="roadmap-step">
+                    <div class="step-number">8</div>
+                    <h3>Мониторинг</h3>
+                    <p>Реализуйте комплексный мониторинг, логирование и оповещения. Создайте производительную систему и устраняйте проблемы.</p>
+                    <div class="tool-list">
+                        <span class="tool-item">Prometheus</span>
+                        <span class="tool-item">Grafana</span>
+                        <span class="tool-item">ELK Stack</span>
+                        <span class="tool-item">Alerting</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cta-container">
+                <a href="#hero" class="cta-button">
+                    Начните приключение
+                    <i data-feather="arrow-up" style="margin-left: 8px;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="script.js"></script>
+</body>
+</html>
