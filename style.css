@@ -616,15 +616,17 @@ nav {
     100% { transform: translate(-50%, -50%) rotate(360deg); }
 }
 
-/* дизайн */
+/* мобильный сайт */
 @media (max-width: 1024px) {
     .devops-content {
         gap: 3rem;
     }
     
     .devops-loop {
-        width: 350px;
-        height: 350px;
+        width: 320px; 
+        height: 320px; 
+        margin: 0 0 0 auto; 
+        margin-left: 215px; 
     }
     
     .loop-point {
@@ -659,8 +661,11 @@ nav {
     }
 
     .devops-loop {
-        width: 300px;
-        height: 300px;
+        width: 400px;
+        height: 400px;
+        margin: 0 0 0 auto;
+        margin-top: 40px;
+        
     }
 
     .loop-point {
@@ -718,8 +723,9 @@ nav {
     }
     
     .devops-loop {
-        width: 260px;
-        height: 260px;
+        width: 400px;
+        height: 400px;
+        margin-left: 175px;
     }
     
     .loop-point {
